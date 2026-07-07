@@ -162,4 +162,4 @@ This app can be deployed to any platform that supports Next.js (Vercel, Netlify,
 
 ## 📄 License
 
-Add your license of choice here (MIT, etc.)
+None
