@@ -159,7 +159,3 @@ This app can be deployed to any platform that supports Next.js (Vercel, Netlify,
 - [ ] Comments
 
 ---
-
-## 📄 License
-
-None
